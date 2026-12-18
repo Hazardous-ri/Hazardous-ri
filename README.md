@@ -73,29 +73,49 @@ ECE Undergraduate at IIIT Una • Web Developer • DSA Learner • ML Enthusias
 
 ---
 
+## 🧭 Project Ecosystem
+
+These are separate repositories grouped by the problems they explore; this map
+does not imply shared services, deployment, or data between projects.
+
+```mermaid
+flowchart TB
+  subgraph AI["Applied AI"]
+    support["Amazon Support Agent<br/>PII masking, retrieval, safety triage, evaluation"]
+    resume["Resume AI<br/>document parsing, prompts, streamed model responses"]
+  end
+  subgraph Apps["Web applications"]
+    portfolio["Portfolio<br/>FastAPI + SQLite + browser UI"]
+    pollutrack["Pollutrack<br/>zip-only React / Express prototype"]
+  end
+  subgraph Practice["Algorithm practice"]
+    leetcode["LeetCode<br/>standalone C++ and SQL solutions"]
+    gfg["GeeksforGeeks<br/>standalone C++ solutions"]
+  end
+  subgraph Community["Open-source contribution"]
+    spikeflow["SpikeFlow<br/>contribution in an upstream project"]
+  end
+```
+
+### Architectural pillars
+
+| Pillar | Projects | What the architecture demonstrates |
+|---|---|---|
+| Applied AI | [Amazon Support Agent](https://github.com/Hazardous-ri/amazon-support-ai-agent), [Resume AI](https://github.com/Hazardous-ri/resume-enhancer) | Retrieval and safety-oriented support workflows; document parsing and provider-based model streaming |
+| Web applications | [Portfolio](https://github.com/Hazardous-ri/my-portfolio), [Pollutrack](https://github.com/Hazardous-ri/pollutrack-demo) | API-backed profile content and a water-sensor dashboard prototype |
+| Algorithm practice | [LeetCode](https://github.com/Hazardous-ri/Leetcode), [GeeksforGeeks](https://github.com/Hazardous-ri/GeeksforGeeks) | Small, independently judgeable problem solutions |
+| Open source | [SpikeFlow contribution](https://github.com/kdsirax/SpikeFlow) | A contribution to a project maintained upstream by its original owners |
+
+The portfolio application has its own FastAPI/SQLite request path. The AI and
+dashboard projects are separate applications, and the DSA repositories are
+solution archives; there is no shared runtime or cross-project data pipeline.
+
 ## 📂 Featured Projects
 
-### 🚗 Smart Car Automation
-
-Automatic headlight and wiper system using LDR and Rain Sensor.
-
-Tech Used:
-
-- Electronics
-- Proteus
-- PCB Designing
-
----
-
-### 💧 PolluTrack
-
-Industrial water pollution monitoring system.
-
-Tech Used:
-
-- HTML
-- CSS
-- JavaScript
+- [Amazon Support Agent](https://github.com/Hazardous-ri/amazon-support-ai-agent) — offline-evaluable support-agent pipeline.
+- [Resume AI](https://github.com/Hazardous-ri/resume-enhancer) — local web app for parsing and discussing a resume with a configured model provider.
+- [Portfolio](https://github.com/Hazardous-ri/my-portfolio) — database-backed portfolio with public and admin views.
+- [Pollutrack](https://github.com/Hazardous-ri/pollutrack-demo) — zip-only water-quality dashboard prototype; see its README for current implementation status.
 
 ---
 
@@ -127,7 +147,7 @@ LinkedIn:
 (Add your LinkedIn)
 
 Portfolio:
-(Coming Soon)
+https://github.com/Hazardous-ri/my-portfolio
 
 ---
 
