@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rishabh Mishra</h1>
+<h1 align="center">Hi 👋, I'm Rishabh Mishra a aspiring student</h1>
 
 <h3 align="center">
 ECE Undergraduate at IIIT Una • Web Developer • DSA Learner • ML Enthusiast
