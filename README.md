@@ -78,7 +78,7 @@ ECE Undergraduate at IIIT Una • Web Developer • DSA Learner • ML Enthusias
 These are separate repositories grouped by the problems they explore; this map
 does not imply shared services, deployment, or data between projects.
 
-```mermaid
+```
 flowchart TB
   subgraph AI["Applied AI"]
     support["Amazon Support Agent<br/>PII masking, retrieval, safety triage, evaluation"]
