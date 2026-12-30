@@ -1,50 +1,26 @@
-<h1 align="center">Hi 👋, I'm Rishabh Mishra a aspiring student</h1>
+<h1 align="center">Hi 👋, I'm Rishabh Mishra</h1>
 
 <h3 align="center">
-ECE Undergraduate at IIIT Una • Web Developer • DSA Learner • ML Enthusiast
+Aspiring Software Engineer | ECE Undergraduate at IIIT Una | Web Developer | DSA & ML Enthusiast
 </h3>
-## 📊 GitHub Stats
 
-![Rishabh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hazardous-ri&show_icons=true&theme=tokyonight&cache_seconds=21600)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hazardous-ri&layout=compact&theme=tokyonight&cache_seconds=21600)
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Hazardous-ri&theme=tokyonight)
+<p align="center">
+  <a href="https://github.com/Hazardous-ri">
+    <img src="https://komarev.com/ghpvc/?username=Hazardous-ri&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+  </a>
+</p>
 
 ---
-## 🐍 Contribution Graph
-
-![Snake Animation](https://raw.githubusercontent.com/Hazardous-ri/Hazardous-ri/output/github-contribution-grid-snake.svg)
-
-## 👀 Profile Views
-
-![](https://komarev.com/ghpvc/?username=Hazardous-ri&color=blue)
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
 ## 🚀 About Me
 
-- 🎓 B.Tech in Electronics and Communication Engineering
-- 🏫 Indian Institute of Information Technology Una
-- 💻 Currently learning Full Stack Web Development
-- 📚 Solving Data Structures & Algorithms daily
-- 🤖 Exploring Machine Learning and AI
-- 🌱 Improving one project every week
-- ⚡ Goal: Become a Software Engineer
+- 🎓 B.Tech in Electronics and Communication Engineering.
+- 🏫 Indian Institute of Information Technology Una.
+- 💻 Currently learning Full Stack Web Development.
+- 📚 Solving Data Structures & Algorithms problems consistently.
+- 🤖 Exploring Machine Learning and AI-powered applications.
+- 🌱 Continuously improving my development skills through projects.
+- ⚡ Goal: Become a skilled Software Engineer.
 
 ---
 
@@ -52,103 +28,182 @@ ECE Undergraduate at IIIT Una • Web Developer • DSA Learner • ML Enthusias
 
 ### Languages
 
-- C++
-- Python
-- JavaScript
-- HTML
-- CSS
+<p>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-### Frameworks
+### Frameworks & Technologies
 
-- React
-- Node.js (Learning)
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</p>
 
 ### Tools
 
-- Git
-- GitHub
-- VS Code
-- Linux
-- Proteus
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Proteus-0078D4?style=for-the-badge"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hazardous-ri&show_icons=true&theme=tokyonight&cache_seconds=21600"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hazardous-ri&layout=compact&theme=tokyonight&cache_seconds=21600"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hazardous-ri&theme=tokyonight"/>
+</p>
+
+---
+
+## 🐍 Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hazardous-ri/Hazardous-ri/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
+</p>
 
 ---
 
 ## 🧭 Project Ecosystem
 
-These are separate repositories grouped by the problems they explore; this map
-does not imply shared services, deployment, or data between projects.
+My projects are separate repositories grouped by the problems they explore. They do not imply shared services, deployment infrastructure, or data pipelines.
 
-```
+**Project architecture overview:**
+
+```mermaid
 flowchart TB
-  subgraph AI["Applied AI"]
-    support["Amazon Support Agent<br/>PII masking, retrieval, safety triage, evaluation"]
-    resume["Resume AI<br/>document parsing, prompts, streamed model responses"]
-  end
-  subgraph Apps["Web applications"]
-    portfolio["Portfolio<br/>FastAPI + SQLite + browser UI"]
-    pollutrack["Pollutrack<br/>zip-only React / Express prototype"]
-  end
-  subgraph Practice["Algorithm practice"]
-    leetcode["LeetCode<br/>standalone C++ and SQL solutions"]
-    gfg["GeeksforGeeks<br/>standalone C++ solutions"]
-  end
-  subgraph Community["Open-source contribution"]
-    spikeflow["SpikeFlow<br/>contribution in an upstream project"]
-  end
+
+    subgraph AI["🤖 Applied AI"]
+        support["Amazon Support Agent"]
+        resume["Resume AI"]
+    end
+
+    subgraph Apps["🌐 Web Applications"]
+        portfolio["Portfolio - FastAPI and SQLite"]
+        pollutrack["Pollutrack - React and Express"]
+    end
+
+    subgraph Practice["💻 Algorithm Practice"]
+        leetcode["LeetCode - C++ and SQL"]
+        gfg["GeeksforGeeks - C++"]
+    end
+
+    subgraph Community["🌍 Open Source"]
+        spikeflow["SpikeFlow Contribution"]
+    end
 ```
 
-### Architectural pillars
+### Architectural Pillars
 
 | Pillar | Projects | What the architecture demonstrates |
 |---|---|---|
-| Applied AI | [Amazon Support Agent](https://github.com/Hazardous-ri/amazon-support-ai-agent), [Resume AI](https://github.com/Hazardous-ri/resume-enhancer) | Retrieval and safety-oriented support workflows; document parsing and provider-based model streaming |
-| Web applications | [Portfolio](https://github.com/Hazardous-ri/my-portfolio), [Pollutrack](https://github.com/Hazardous-ri/pollutrack-demo) | API-backed profile content and a water-sensor dashboard prototype |
-| Algorithm practice | [LeetCode](https://github.com/Hazardous-ri/Leetcode), [GeeksforGeeks](https://github.com/Hazardous-ri/GeeksforGeeks) | Small, independently judgeable problem solutions |
-| Open source | [SpikeFlow contribution](https://github.com/kdsirax/SpikeFlow) | A contribution to a project maintained upstream by its original owners |
+| Applied AI | Amazon Support Agent, Resume AI | Retrieval, safety-oriented support workflows, document parsing and model streaming |
+| Web Applications | Portfolio, Pollutrack | API-backed profile content and water-quality dashboard prototype |
+| Algorithm Practice | LeetCode, GeeksforGeeks | Independently judgeable C++ and SQL solutions |
+| Open Source | SpikeFlow | Contribution to an upstream open-source project |
 
-The portfolio application has its own FastAPI/SQLite request path. The AI and
-dashboard projects are separate applications, and the DSA repositories are
-solution archives; there is no shared runtime or cross-project data pipeline.
+The portfolio application has its own FastAPI/SQLite request path. The AI and dashboard projects are separate applications, while the DSA repositories contain independent problem solutions.
+
+---
 
 ## 📂 Featured Projects
 
-- [Amazon Support Agent](https://github.com/Hazardous-ri/amazon-support-ai-agent) — offline-evaluable support-agent pipeline.
-- [Resume AI](https://github.com/Hazardous-ri/resume-enhancer) — local web app for parsing and discussing a resume with a configured model provider.
-- [Portfolio](https://github.com/Hazardous-ri/my-portfolio) — database-backed portfolio with public and admin views.
-- [Pollutrack](https://github.com/Hazardous-ri/pollutrack-demo) — zip-only water-quality dashboard prototype; see its README for current implementation status.
+### 🤖 AI Customer Support Agent
+
+[View Repository](https://github.com/Hazardous-ri/amazon-support-ai-agent)
+
+- Python-based AI customer support pipeline.
+- Retrieval-Augmented Generation (RAG).
+- PII masking and safety triage.
+- Hybrid BM25 and dense retrieval.
+- LLM evaluation and intent classification.
+
+### 📄 AI Resume Enhancer
+
+[View Repository](https://github.com/Hazardous-ri/resume-enhancer)
+
+- AI-powered resume analysis application.
+- Built using Python and Flask.
+- PDF/DOCX document parsing.
+- Integration with Claude and Gemini.
+- Streamed model responses using SSE.
+
+### 🌐 Personal Portfolio
+
+[View Repository](https://github.com/Hazardous-ri/my-portfolio)
+
+- Database-backed personal portfolio.
+- FastAPI backend and SQLite database.
+- Public portfolio and admin views.
+- Contact management functionality.
+
+### 💧 Pollutrack
+
+[View Repository](https://github.com/Hazardous-ri/pollutrack-demo)
+
+- Industrial water-quality monitoring dashboard prototype.
+- Frontend interaction design and UX development.
+- Water pollutant analysis using YOLO and NTU turbidity model.
+- React/Express prototype.
 
 ---
 
 ## 📈 Currently Learning
 
-- Advanced DSA
-- React
-- Backend Development
-- Machine Learning
+- Advanced Data Structures & Algorithms.
+- React and modern frontend development.
+- Backend development using Python and FastAPI.
+- Machine Learning and AI.
+- Open-source development and collaboration.
 
 ---
 
 ## 🎯 2026 Goals
 
-- Solve 500+ DSA Questions
-- Build 10 Full Stack Projects
-- Learn Machine Learning
-- Open Source Contributions
-- Internship at Product-Based Company
+- Solve 500+ DSA questions.
+- Build 10 full-stack projects.
+- Strengthen Machine Learning fundamentals.
+- Make meaningful open-source contributions.
+- Secure an internship at a product-based company.
+- Become a better problem solver and software developer.
 
 ---
 
 ## 📫 Connect With Me
 
-GitHub:
-https://github.com/Hazardous-ri
+<p align="left">
+  <a href="https://github.com/Hazardous-ri">
+    <img src="https://img.shields.io/badge/GitHub-Hazardous--ri-181717?style=for-the-badge&logo=github"/>
+  </a>
 
-LinkedIn:
-(Add your LinkedIn)
+  <a href="https://linkedin.com/in/rishabh-mishra-661745323/">
+    <img src="https://img.shields.io/badge/LinkedIn-Rishabh%20Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 
-Portfolio:
-https://github.com/Hazardous-ri/my-portfolio
+  <a href="https://github.com/Hazardous-ri/my-portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Repository-2E8B57?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+<p align="center">
+  ⭐ Thanks for visiting my profile!  
+  <br/>
+  Keep Learning. Keep Building. Keep Growing. 🚀
+</p>
